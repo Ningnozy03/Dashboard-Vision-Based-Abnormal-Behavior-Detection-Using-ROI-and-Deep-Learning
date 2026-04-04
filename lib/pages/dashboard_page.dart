@@ -25,7 +25,7 @@ class _DashboardPageState extends State<DashboardPage> {
           content: TextField(
             controller: controller,
             decoration: const InputDecoration(
-              hintText: 'เช่น http://192.168.43.21:8000',
+              hintText: 'เช่น http://1111.111.0.101:8000',
               labelText: 'Base URL',
             ),
             keyboardType: TextInputType.url,
