@@ -4,7 +4,7 @@ class AppConfig {
   static const _kBaseUrlKey = 'base_url';
 
   // เปลี่ยนจาก const -> String ปกติ
-  static String baseUrl = "http://192.168.0.109:8000";
+  static String baseUrl = "http://111.111.0.101:8000";
 
   static String get streamUrl => "$baseUrl/stream";
   static String get eventsUrl => "$baseUrl/events";
